@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(227, 235, 143);">
+    <table style="border: 0.1ch solid black; margin: auto; background-color: rgb(216, 226, 102);" >
+
+        <tr><th colspan="2">
+            <h1>REGISTRATION FORM </h1></th>
+        </tr>
+        
+        <tr>
+            <td>NAME</td>
+            <td><input type="text" placeholder="Your Name" style="width: 250px; background-color: rgb(229, 236, 147);" required ></td>
+            
+        </tr>
+        <tr>
+            <td>G-MAIL</td>
+               <td> <input type="email" placeholder="user@gmail.com"style="width: 250px; background-color: rgb(229, 236, 147);" required></td>
+        </tr>
+        <tr>
+            <td>CONTACT NUMBER</td>
+                <td><select name="country code" id="country" style="height: 20px; background-color: rgb(229, 236, 147);;" required>
+                    <option value="+91">+91</option>
+                    <option value="+1">+1</option>
+                    <option value="+44">+44</option>
+                    <option value="+99">+99</option>
+                </select>
+                    <input type="tel" pattern="[0-9]*" inputmode="numeric" placeholder="eg: 9876543210" maxlength="10" style="width: 200px; background-color: rgb(229, 236, 147);" required></td>
+        </tr>
+        <tr>
+            <td>GENDER </td>
+                <td><input type="radio" id="male" name="gender" value="male">
+                male
+                <input type="radio" id="female" name="gender" value="female">
+                female
+                <input type="radio" id="other" name="gender" value="other">
+                other</td>
+        </tr>
+        <tr>
+               <td> QUALIFICATION</td>
+               <td> <select name="qualification" id="qualification" QUALIFICATION style="width: 255px; background-color: rgb(229, 236, 147);" required>
+                    <option value=""disabled selected hidden>your qualification</option>                    
+                    <option value="ECE">ECE</option>
+                    <option value="MECH">MECH</option>
+                    <option value="CIVIL">CIVIL</option>
+                    <option value="IT">IT</option>
+                    <optgroup label="CSE">
+                        <option value="CSE-general">CSE general</option>
+                        <option value="CSE-AIML">CSE AIML</option>
+                        <option value="CSE-DS">CSE DS</option>
+                    </optgroup>
+                </select></td>
+        </tr>
+        <tr><td>DATE OF BIRTH</td>
+            <td>
+                <input type="date" name="dob" id="dob" style="width: 250px; background-color: rgb(229, 236, 147);" required>
+            </td>
+        </tr>
+        <tr>
+            <td>PARENT NAME:</td>
+            <td><input type="text" placeholder="Parent Name" style="width: 250px; background-color: rgb(229, 236, 147);" required></td>
+        </tr>
+         <tr>
+            <td>PARENT NUMBER:</td>
+                <td><select name="country code" id="country" style="height: 20px; background-color: rgb(229, 236, 147);"  required>
+                    <option value="+91">+91</option>
+                    <option value="+1">+1</option>
+                    <option value="+44">+44</option>
+                    <option value="+99">+99</option>
+                </select>
+                    <input type="tel" inputmode="numeric" pattern="[0-9]*" placeholder="eg: 9876543210" maxlength="10" style="width: 200px; background-color: rgb(229, 236, 147);" required></td>
+        </tr>
+         <tr>
+               <td>INTRESTED COURCE</td>
+               <td> <select name="INTREST" id="INTREST" style="width: 255px; background-color: rgb(229, 236, 147);" required>
+                    <option value=""disabled selected hidden>Intrasted corse</option>
+                    <option value="MCA">MCA</option>
+                    <option value="MTECH">MTECH</option>
+                    <option value="MCOM">MCOM</option>
+                    <option value="MBA">MBA</option>
+                </select></td>
+        </tr>
+        <tr>
+        <tr>
+            <td>ADDRESS</td>
+            <td><textarea name="address" id="address" placeholder="address" style="width: 250px; height: 15px; background-color: rgb(229, 236, 147);" required></textarea></td>
+        </tr>
+        <tr>
+    </table>
+    <input type="submit"  >
+
+   
+</body>
+</html>
